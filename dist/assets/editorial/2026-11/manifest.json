@@ -1,0 +1,76 @@
+{
+  "title": "Mass Reaction editorial materials",
+  "release_date": null,
+  "files": [
+    {
+      "name": "01-gameplay.png",
+      "bytes": 6408100,
+      "sha256": "f3efb6f4edd0d0a5c9e948e6167f9fb3ef6577ce9509f5cba0a9f3b030a9e23b"
+    },
+    {
+      "name": "02-start-of-run.png",
+      "bytes": 6436480,
+      "sha256": "746a38ef3cc05cace5cf01287c10441c39ec821fabc287725034ae9c3aaca89b"
+    },
+    {
+      "name": "03-colour-zap.png",
+      "bytes": 4844280,
+      "sha256": "410044f2cf7b0e6abbfc504bae4c0905b0f2bff22a353b8063a3ec3d728d5aa9"
+    },
+    {
+      "name": "04-onboarding-balance.png",
+      "bytes": 2641332,
+      "sha256": "e6b711e26c03073b2f0b905e5ee20d0a5d9efa6867899640ffd2a9250ecf27ff"
+    },
+    {
+      "name": "05-onboarding-match.png",
+      "bytes": 2557784,
+      "sha256": "f732caffaef05bf5f70226cc147069cac15940451c12eb95241406730a4fd545"
+    },
+    {
+      "name": "06-language-settings.png",
+      "bytes": 4726083,
+      "sha256": "4d97a03d22c1dfb34202b06d75a39f2269e7d0504df7f7262a3cd99d3fa64012"
+    },
+    {
+      "name": "07-promotional-illustration.png",
+      "bytes": 2249485,
+      "sha256": "39a467beeb6f3a753da51f138b0de16cfc21c276d148fa1dd49064d90cb064c8"
+    },
+    {
+      "name": "08-app-icon.png",
+      "bytes": 1126117,
+      "sha256": "0ca2f5a4e5e8bc0dadf466784a4012930b23b118f50c2d26aa792f9d1a4d3f0c"
+    },
+    {
+      "name": "editorial-page-1.jpg",
+      "bytes": 389021,
+      "sha256": "d874c8f8c362e65975918fd1fe4b5aee9e240b08b5a2bbffd532664fa634e1aa"
+    },
+    {
+      "name": "editorial-page-2.jpg",
+      "bytes": 328413,
+      "sha256": "e0406edbb882892c055cb1a36e089c78e98cc56307cacd027f4bef10b6540923"
+    },
+    {
+      "name": "editorial-page-3.jpg",
+      "bytes": 308215,
+      "sha256": "40295a0e84747bea6f53f64628eb5d5971bc872fd954774075050f5c64f165c1"
+    },
+    {
+      "name": "editorial-page-4.jpg",
+      "bytes": 283297,
+      "sha256": "cdbc888c99ba98cf86a1ef1b651edf21b3b8d3f971328a28b4fa964d5afbc20e"
+    },
+    {
+      "name": "mass-reaction-editorial-preview.pdf",
+      "bytes": 9470844,
+      "sha256": "2561820edb3e278b2b2347759fa5131b75aa7da9fc5dac15d25309672aa3f352"
+    },
+    {
+      "name": "mass-reaction-original-images.zip",
+      "bytes": 30934620,
+      "sha256": "1c9e9b7fd300ceb8bc3bad95efc7fb612cf712232324a7b8bcf56ee197294f21"
+    }
+  ]
+}
