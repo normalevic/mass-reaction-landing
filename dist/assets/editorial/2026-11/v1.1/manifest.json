@@ -1,0 +1,72 @@
+{
+  "title": "Mass Reaction 1.1 editorial materials",
+  "version": "1.1",
+  "release_date": "2026-11-25",
+  "files": [
+    {
+      "name": "01-gameplay.png",
+      "bytes": 6408100,
+      "sha256": "f3efb6f4edd0d0a5c9e948e6167f9fb3ef6577ce9509f5cba0a9f3b030a9e23b"
+    },
+    {
+      "name": "02-start-of-run.png",
+      "bytes": 6436480,
+      "sha256": "746a38ef3cc05cace5cf01287c10441c39ec821fabc287725034ae9c3aaca89b"
+    },
+    {
+      "name": "03-colour-zap.png",
+      "bytes": 4844280,
+      "sha256": "410044f2cf7b0e6abbfc504bae4c0905b0f2bff22a353b8063a3ec3d728d5aa9"
+    },
+    {
+      "name": "04-onboarding.png",
+      "bytes": 2950315,
+      "sha256": "3af8598ed77526f98174f0eaf5813e3d445c7a42527bf428d01f48414d91a275"
+    },
+    {
+      "name": "06-language-settings.png",
+      "bytes": 4726083,
+      "sha256": "4d97a03d22c1dfb34202b06d75a39f2269e7d0504df7f7262a3cd99d3fa64012"
+    },
+    {
+      "name": "07-promotional-illustration.png",
+      "bytes": 2249485,
+      "sha256": "39a467beeb6f3a753da51f138b0de16cfc21c276d148fa1dd49064d90cb064c8"
+    },
+    {
+      "name": "08-app-icon.png",
+      "bytes": 1126117,
+      "sha256": "0ca2f5a4e5e8bc0dadf466784a4012930b23b118f50c2d26aa792f9d1a4d3f0c"
+    },
+    {
+      "name": "editorial-page-1.jpg",
+      "bytes": 389395,
+      "sha256": "a564c8d6e388b7af6a3d296901a7dafe4bb008330c867b542b374b04341035c6"
+    },
+    {
+      "name": "editorial-page-2.jpg",
+      "bytes": 328800,
+      "sha256": "960c15a0763df9e03feb1c3ec47ab510154933d86682e7e5bc7b60984396ad69"
+    },
+    {
+      "name": "editorial-page-3.jpg",
+      "bytes": 308585,
+      "sha256": "86e8d18fb07157e1f667799cbfe8eb4e459130d1fa00788760d8015958e7e3d6"
+    },
+    {
+      "name": "editorial-page-4.jpg",
+      "bytes": 308324,
+      "sha256": "c985c8e2293a688ef79fe69bec4329e0e9b6fbb41acd5d5be1ef72ae30645a5f"
+    },
+    {
+      "name": "mass-reaction-editorial-preview.pdf",
+      "bytes": 10078476,
+      "sha256": "7f0d4ef67df91013b267c7846dee92a1c61c2f9dd2c3b1414413b3bff7147ff5"
+    },
+    {
+      "name": "mass-reaction-original-images.zip",
+      "bytes": 28686288,
+      "sha256": "bf8916b98a5177b50e49c51a71ea8fdcb8b7a60e1d63cfdacc95e05cd0cf3d8d"
+    }
+  ]
+}
